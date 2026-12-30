@@ -1,0 +1,55 @@
+/* Beside a sent message's bubble (Elanor's place for a message's actions): small and dimmed until used, as the actions
+ * under an answer. Elanor's tokens only. */
+
+.actions {
+	--control: var(--semantic-dimension-size-small);
+
+	gap: 0;
+	color: var(--semantic-color-icon-secondary);
+}
+
+.control,
+.count {
+	min-inline-size: var(--control);
+	min-block-size: var(--control);
+	inline-size: auto;
+	block-size: auto;
+	opacity: var(--semantic-number-opacity-message-pending);
+	transition: opacity var(--semantic-transition-feedback);
+}
+
+.control svg {
+	inline-size: var(--semantic-dimension-size-x-small);
+	block-size: var(--semantic-dimension-size-x-small);
+}
+
+/* Nothing further on that side: fainter than what can be pressed. */
+.control:disabled {
+	opacity: calc(var(--semantic-number-opacity-message-pending) / 2);
+}
+
+.count {
+	padding: 0;
+	border: 0;
+	border-radius: var(--semantic-dimension-radius-small);
+	background: none;
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-tertiary);
+	font-variant-numeric: tabular-nums;
+}
+
+.control:enabled:is(:hover, :focus-visible),
+.count:enabled:is(:hover, :focus-visible) {
+	opacity: 1;
+}
+
+.count:focus-visible {
+	outline: var(--semantic-dimension-border-width-focus-ring) solid var(--semantic-color-focus-ring);
+}
+
+/* A finger needs more room than a pointer. */
+@media (pointer: coarse) {
+	.actions {
+		--control: var(--semantic-dimension-size-medium);
+	}
+}

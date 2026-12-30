@@ -1,0 +1,22 @@
+/* Keep the exact quoted lines readable without letting long commands widen the transcript. */
+.letter {
+	min-inline-size: 0;
+	overflow-wrap: anywhere;
+}
+.extra {
+	white-space: pre-wrap;
+}
+.letter details {
+	color: var(--semantic-color-text-secondary);
+}
+.go {
+	font: inherit;
+	color: inherit;
+	background: none;
+	border: 0;
+	text-align: start;
+	padding: var(--semantic-dimension-space-gap-x-small);
+}
+.go:enabled:hover {
+	text-decoration: underline;
+}

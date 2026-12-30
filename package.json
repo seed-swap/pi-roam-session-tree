@@ -1,0 +1,41 @@
+{
+	"name": "janbam-session-tree",
+	"version": "0.1.0",
+	"description": "Goes back to any message of a session, lets you edit and send it again, and switches between the versions. Nothing is lost: every version stays.",
+	"keywords": [
+		"pi-roam-plugin"
+	],
+	"license": "SEE LICENSE IN LICENSE.md",
+	"repository": "github:seed-swap/pi-roam-session-tree",
+	"type": "module",
+	"exports": {
+		"./contract": "./contract.ts",
+		"./web": "./contract.web.ts"
+	},
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"dependencies": {
+		"janbam-notes": "git+https://github.com/seed-swap/pi-roam-notes.git#v0.1.0"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^0.0.0-janbam.1.12.0.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.3.5",
+		"@earendil-works/elanor-markdown": "*",
+		"@earendil-works/elanor-react": "*",
+		"@earendil-works/pi-roam": "1.12.0",
+		"@types/node": "22.19.19",
+		"@types/react": "19.2.14",
+		"react": "19.3.0",
+		"react-dom": "19.3.0",
+		"typescript": "7.1.1-rc"
+	},
+	"scripts": {
+		"format": "biome check --write .",
+		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check .",
+		"test": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 \"test/*.test.ts\"",
+		"test:page": "PI_ROAM_BROWSER_TESTS=1 node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 --test-force-exit test/page.test.ts"
+	}
+}

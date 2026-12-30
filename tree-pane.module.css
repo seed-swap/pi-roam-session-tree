@@ -1,0 +1,106 @@
+/* The session tree: rows of one height (tree-pane.tsx, `ROW`) whose lines meet at their edges, so no gap between them.
+ * The version shown in full ink, the others dimmed. Elanor's tokens only. */
+
+.pane {
+	min-inline-size: 0;
+	padding: var(--semantic-dimension-space-padding-small);
+}
+
+.list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.row {
+	display: flex;
+	align-items: center;
+	gap: var(--semantic-dimension-space-gap-small);
+	inline-size: 100%;
+	block-size: 44px;
+	padding: 0;
+	padding-inline-end: var(--semantic-dimension-space-padding-small);
+	border: 0;
+	border-radius: var(--semantic-dimension-radius-small);
+	background: none;
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-secondary);
+	text-align: start;
+}
+
+.row[data-session-tree-shown] {
+	color: var(--semantic-color-text-primary);
+}
+
+.row:enabled:hover {
+	background: var(--semantic-color-background-fill-ghost-neutral-hover);
+}
+
+.row:enabled:active {
+	background: var(--semantic-color-background-fill-ghost-neutral-active);
+}
+
+.row:focus-visible {
+	outline: var(--semantic-dimension-border-width-focus-ring) solid var(--semantic-color-focus-ring);
+	outline-offset: calc(-1 * var(--semantic-dimension-border-width-focus-ring));
+}
+
+.lanes {
+	flex: none;
+}
+
+.line {
+	fill: none;
+	stroke: var(--semantic-color-border-primary);
+	stroke-width: 1.5;
+}
+
+.dot {
+	fill: var(--semantic-color-background-canvas);
+	stroke: var(--semantic-color-icon-secondary);
+	stroke-width: 1.5;
+}
+
+.line[data-lane="shown"] {
+	stroke: var(--semantic-color-icon-primary);
+}
+
+.dot[data-lane="shown"] {
+	fill: var(--semantic-color-icon-primary);
+	stroke: var(--semantic-color-icon-primary);
+}
+
+.said {
+	flex: 1 1 auto;
+	min-inline-size: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.by {
+	margin-inline-end: var(--semantic-dimension-space-gap-x-small);
+	color: var(--semantic-color-text-secondary);
+}
+
+.time {
+	flex: none;
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-tertiary);
+	font-variant-numeric: tabular-nums;
+}
+/* Reserve a separate hit area without changing the height of the lanes. */
+.marked {
+	display: flex;
+}
+.marked .row {
+	min-inline-size: 0;
+}
+.note {
+	background: none;
+	border: 0;
+	color: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+	min-inline-size: 40px;
+}

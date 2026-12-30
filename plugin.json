@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "janbam.sessiontree",
+	"version": "0.1.0",
+	"title": "Session tree",
+	"description": "Goes back to any message of a session, lets you edit and send it again, and switches between the versions. Nothing is lost: every version stays.",
+	"icon": "lan",
+	"requires": ["pi.harness", "pi.sessions", "pi.transcript"]
+}

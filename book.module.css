@@ -1,0 +1,132 @@
+/* The short column is a reading surface. Indentation stops before it eats a phone; the number always gives full depth. */
+.book,
+.entries {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.book {
+	font: var(--semantic-typography-ui-primary);
+	color: var(--semantic-color-text-primary);
+	overflow-wrap: anywhere;
+}
+.chapter {
+	margin-block: var(--semantic-dimension-space-gap-small);
+	border: 1px solid var(--semantic-color-border-secondary);
+	border-inline-start-width: 3px;
+	border-radius: var(--semantic-dimension-radius-medium);
+}
+.chapter[data-shown] {
+	background: var(--semantic-color-background-fill-ghost-neutral-hover);
+}
+.heading,
+.entries button,
+.tabs button,
+.link {
+	background: none;
+	border: 0;
+	color: inherit;
+	font: inherit;
+	text-align: start;
+	cursor: pointer;
+	min-block-size: 44px;
+}
+.heading,
+.entries button {
+	display: grid;
+	gap: 4px;
+	padding: 12px;
+	width: 100%;
+	overflow-wrap: anywhere;
+}
+.heading:hover,
+.entries button:enabled:hover,
+.tabs button:hover,
+.link:hover {
+	background: var(--semantic-color-background-fill-ghost-neutral-hover);
+}
+.title {
+	display: grid;
+	grid-template-columns: auto 1fr auto;
+	gap: 8px;
+	align-items: baseline;
+}
+.title strong:first-child {
+	font-variant-numeric: tabular-nums;
+	max-width: 12ch;
+}
+.meta,
+.history,
+.entries,
+.tabs,
+.link {
+	font: var(--semantic-typography-ui-secondary);
+	color: var(--semantic-color-text-secondary);
+}
+.meta strong,
+.link {
+	color: var(--semantic-color-text-link);
+}
+.outcome {
+	padding-block-start: 4px;
+}
+.inside {
+	padding: 0 12px 10px;
+}
+.bar {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+	min-height: 44px;
+}
+.link {
+	min-width: 40px;
+	text-align: center;
+}
+.tabs {
+	display: flex;
+	border-bottom: 1px solid var(--semantic-color-border-primary);
+	margin-block-end: 6px;
+	flex-wrap: wrap;
+}
+.tabs button {
+	flex: auto;
+	text-align: center;
+	padding: 0 6px;
+	border-bottom: 2px solid transparent;
+}
+.tabs button[aria-pressed="true"] {
+	border-color: var(--semantic-color-text-primary);
+	color: var(--semantic-color-text-primary);
+	font-weight: var(--semantic-font-weight-ui-selected);
+}
+.history summary {
+	cursor: pointer;
+	padding-block: 12px;
+}
+.form {
+	display: grid;
+	gap: 12px;
+	padding-block-start: 8px;
+}
+.form > * {
+	min-width: 0;
+}
+.message {
+	max-width: 100%;
+	overflow: auto;
+	user-select: text;
+	-webkit-user-select: text;
+	color: var(--semantic-color-text-primary);
+}
+.entries button {
+	padding: 8px 0;
+	color: var(--semantic-color-text-primary);
+	border-bottom: 1px solid var(--semantic-color-border-secondary);
+}
+.entries button:disabled,
+.link:disabled {
+	color: var(--semantic-color-text-secondary);
+	cursor: default;
+}
