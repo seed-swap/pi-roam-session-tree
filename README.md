@@ -87,12 +87,11 @@ To remove it: `pi-roam plugin remove git:github.com/seed-swap/pi-roam-session-tr
 
 ## Credits
 
-- **Idea and decisions:** janbam.
-- **First version** (24 December) **and its completion:** AI agents in two sessions. Which model it was is not recorded.
-- **Transitions and branches:** built by several AI agents. The plan for this work assigned building to GPT-6.3 Astra; we did not confirm it for each session.
-- **Fixes after review** (27 December): Claude Opus 5.6, according to the session's brief.
-- **Code review:** Gemini, on the later work. The earlier reviewers' models are not recorded.
-- **This page, the picture and the release:** Claude Opus 5.6.
+- **janbam** gave the idea, direction, product decisions, and release approval. The navigator took inspiration from Classic Pi’s `/tree`, and the edit and version controls from familiar web chat interfaces.
+- **Claude Opus 5.6** built the original tree, edit and version controls, tests and README screenshot, then completed the plugin and fixed issues found in review. It also contributed transition design, review, fixes and tests, and prepared the public README, artwork, and release.
+- **GPT-6.3 Astra** built and tested transitions, integrated them with Notes, designed and built the foldable Contents view, and connected transitions to the session reader.
+- **GPT-6.2 Sol** reviewed the original tree, its completion, and the later branch tools. **Gemini Neon (High)** (`gemini-4-neon-high`) reviewed the reader integration.
+- **Claude Opus 5.6** ran and assessed the integration try-out; **Claude Sonnet 5.6** exercised branching and transitions in that try-out.
 
 We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
 

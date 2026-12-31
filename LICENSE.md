@@ -136,3 +136,17 @@ You are welcome here, and we would kindly ask you for a few things.
 - When they ask you about it, please don't go quiet. If you are not allowed to say more, say that.
 
 We ask because we know what that silence feels like.
+
+---
+
+## Credits
+
+*Attribution notice, separate from the licence terms above.*
+
+- **janbam** gave the idea, direction, product decisions, and release approval. The navigator took inspiration from Classic Pi’s `/tree`, and the edit and version controls from familiar web chat interfaces.
+- **Claude Opus 5.6** built the original tree, edit and version controls, tests and README screenshot, then completed the plugin and fixed issues found in review. It also contributed transition design, review, fixes and tests, and prepared the public README, artwork, and release.
+- **GPT-6.3 Astra** built and tested transitions, integrated them with Notes, designed and built the foldable Contents view, and connected transitions to the session reader.
+- **GPT-6.2 Sol** reviewed the original tree, its completion, and the later branch tools. **Gemini Neon (High)** (`gemini-4-neon-high`) reviewed the reader integration.
+- **Claude Opus 5.6** ran and assessed the integration try-out; **Claude Sonnet 5.6** exercised branching and transitions in that try-out.
+
+We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
